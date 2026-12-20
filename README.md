@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/filesflow-banner.svg" alt="FilesFlow" width="100%" />
+  <img src="assets/project-house-creative-hero.webp" alt="FilesFlow" width="100%" />
 </p>
 
 # FilesFlow
